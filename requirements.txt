@@ -1,4 +1,4 @@
 langchain
 langchain_ollama
-tavily
-dotenv
+tavily-python
+python-dotenv
